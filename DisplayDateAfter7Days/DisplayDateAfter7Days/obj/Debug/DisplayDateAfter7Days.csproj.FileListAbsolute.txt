@@ -1,0 +1,8 @@
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayDateAfter7Days\DisplayDateAfter7Days\bin\Debug\DisplayDateAfter7Days.exe.config
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayDateAfter7Days\DisplayDateAfter7Days\bin\Debug\DisplayDateAfter7Days.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayDateAfter7Days\DisplayDateAfter7Days\bin\Debug\DisplayDateAfter7Days.pdb
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayDateAfter7Days\DisplayDateAfter7Days\obj\Debug\DisplayDateAfter7Days.csproj.AssemblyReference.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayDateAfter7Days\DisplayDateAfter7Days\obj\Debug\DisplayDateAfter7Days.csproj.SuggestedBindingRedirects.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayDateAfter7Days\DisplayDateAfter7Days\obj\Debug\DisplayDateAfter7Days.csproj.CoreCompileInputs.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayDateAfter7Days\DisplayDateAfter7Days\obj\Debug\DisplayDateAfter7Days.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayDateAfter7Days\DisplayDateAfter7Days\obj\Debug\DisplayDateAfter7Days.pdb

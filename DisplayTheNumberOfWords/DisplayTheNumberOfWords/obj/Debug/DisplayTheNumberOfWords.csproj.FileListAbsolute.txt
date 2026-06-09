@@ -1,0 +1,8 @@
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTheNumberOfWords\DisplayTheNumberOfWords\bin\Debug\DisplayTheNumberOfWords.exe.config
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTheNumberOfWords\DisplayTheNumberOfWords\bin\Debug\DisplayTheNumberOfWords.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTheNumberOfWords\DisplayTheNumberOfWords\bin\Debug\DisplayTheNumberOfWords.pdb
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTheNumberOfWords\DisplayTheNumberOfWords\obj\Debug\DisplayTheNumberOfWords.csproj.AssemblyReference.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTheNumberOfWords\DisplayTheNumberOfWords\obj\Debug\DisplayTheNumberOfWords.csproj.SuggestedBindingRedirects.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTheNumberOfWords\DisplayTheNumberOfWords\obj\Debug\DisplayTheNumberOfWords.csproj.CoreCompileInputs.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTheNumberOfWords\DisplayTheNumberOfWords\obj\Debug\DisplayTheNumberOfWords.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTheNumberOfWords\DisplayTheNumberOfWords\obj\Debug\DisplayTheNumberOfWords.pdb

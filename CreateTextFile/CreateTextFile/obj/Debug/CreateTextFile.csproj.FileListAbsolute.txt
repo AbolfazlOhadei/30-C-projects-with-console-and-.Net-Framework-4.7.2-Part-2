@@ -1,0 +1,8 @@
+C:\Users\AbolfazlOhadei\Desktop\Projects\CreateTextFile\CreateTextFile\bin\Debug\CreateTextFile.exe.config
+C:\Users\AbolfazlOhadei\Desktop\Projects\CreateTextFile\CreateTextFile\bin\Debug\CreateTextFile.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\CreateTextFile\CreateTextFile\bin\Debug\CreateTextFile.pdb
+C:\Users\AbolfazlOhadei\Desktop\Projects\CreateTextFile\CreateTextFile\obj\Debug\CreateTextFile.csproj.AssemblyReference.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\CreateTextFile\CreateTextFile\obj\Debug\CreateTextFile.csproj.SuggestedBindingRedirects.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\CreateTextFile\CreateTextFile\obj\Debug\CreateTextFile.csproj.CoreCompileInputs.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\CreateTextFile\CreateTextFile\obj\Debug\CreateTextFile.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\CreateTextFile\CreateTextFile\obj\Debug\CreateTextFile.pdb

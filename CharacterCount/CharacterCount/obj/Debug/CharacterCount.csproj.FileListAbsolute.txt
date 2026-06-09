@@ -1,0 +1,8 @@
+C:\Users\AbolfazlOhadei\Desktop\Projects\CharacterCount\CharacterCount\bin\Debug\CharacterCount.exe.config
+C:\Users\AbolfazlOhadei\Desktop\Projects\CharacterCount\CharacterCount\bin\Debug\CharacterCount.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\CharacterCount\CharacterCount\bin\Debug\CharacterCount.pdb
+C:\Users\AbolfazlOhadei\Desktop\Projects\CharacterCount\CharacterCount\obj\Debug\CharacterCount.csproj.AssemblyReference.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\CharacterCount\CharacterCount\obj\Debug\CharacterCount.csproj.SuggestedBindingRedirects.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\CharacterCount\CharacterCount\obj\Debug\CharacterCount.csproj.CoreCompileInputs.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\CharacterCount\CharacterCount\obj\Debug\CharacterCount.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\CharacterCount\CharacterCount\obj\Debug\CharacterCount.pdb

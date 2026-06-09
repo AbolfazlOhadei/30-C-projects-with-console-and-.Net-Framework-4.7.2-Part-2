@@ -1,0 +1,8 @@
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTextWithoutSpaces\DisplayTextWithoutSpaces\bin\Debug\DisplayTextWithoutSpaces.exe.config
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTextWithoutSpaces\DisplayTextWithoutSpaces\bin\Debug\DisplayTextWithoutSpaces.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTextWithoutSpaces\DisplayTextWithoutSpaces\bin\Debug\DisplayTextWithoutSpaces.pdb
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTextWithoutSpaces\DisplayTextWithoutSpaces\obj\Debug\DisplayTextWithoutSpaces.csproj.AssemblyReference.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTextWithoutSpaces\DisplayTextWithoutSpaces\obj\Debug\DisplayTextWithoutSpaces.csproj.SuggestedBindingRedirects.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTextWithoutSpaces\DisplayTextWithoutSpaces\obj\Debug\DisplayTextWithoutSpaces.csproj.CoreCompileInputs.cache
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTextWithoutSpaces\DisplayTextWithoutSpaces\obj\Debug\DisplayTextWithoutSpaces.exe
+C:\Users\AbolfazlOhadei\Desktop\Projects\DisplayTextWithoutSpaces\DisplayTextWithoutSpaces\obj\Debug\DisplayTextWithoutSpaces.pdb
